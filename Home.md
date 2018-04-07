@@ -17,5 +17,5 @@ Stash is still very early in its development. You should expect things to be a b
 Docker Install
 
 Source Install
-* Linux (Ubuntu)
+* [Linux (Ubuntu)](Install-from-Source-(Ubuntu))
 * MacOS
