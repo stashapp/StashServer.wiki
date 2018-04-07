@@ -18,5 +18,5 @@ Docker Install
 * [Docker](Install-from-Docker) (tested: Mac / Linux)
 
 Source Install
-* [Linux (Ubuntu)](Install-from-Source-(Ubuntu)) :penguin:
+* [Linux (Ubuntu)](Install-from-Source-(Ubuntu))
 * MacOS
