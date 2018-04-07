@@ -15,6 +15,7 @@ Stash is still very early in its development. You should expect things to be a b
 
 ## Installation
 Docker Install
+
 Source Install
-* Linux
+* Linux (Ubuntu)
 * MacOS
