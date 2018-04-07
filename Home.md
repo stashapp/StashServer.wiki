@@ -6,9 +6,9 @@ StashServer is a web application (Mac / Linux at the moment) that helps you view
 * Upload images and descriptions of your favorite performers and studios. Associate those performers and studios with your media in your collection.
 * Video snapshots and previews of your videos when hovering over a scene
 * Scrubbing across a video presents a video preview of your current location in the video (VTT)
-* Create markers within a video to note interesting events in the scene.
 * Awesome SceneWall that creates a video wall with previews of your movies constantly playing.
 * Data portability. Export the information in StashServer to JSON format which can be imported into other applications.
-* Scan for new files in your collection and generate previews all within StashServer. (pre-alpha)
+* Create markers within a video to note interesting events in the scene.(new!)
+* Scan for new files in your collection and generate previews all within StashServer. (new!)
 
 Stash is still very early in its development. You should expect things to be a bit rough around the edges and occasionally break. That said, StashServer is very usable if you're a bit handy on the command line. If you have suggestions for any features please submit them in the [Issues](https://github.com/StashApp/StashServer/issues) area. 
