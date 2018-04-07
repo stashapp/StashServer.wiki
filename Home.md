@@ -1,4 +1,4 @@
-StashServer is a web application (Mac / Linux at the moment) that helps you view and organize your porn from any device on your network via your favorite web browser. Stashserver will store information about your collection in a database which you can instantly search, filter, and sort your videos and pictures.
+StashServer is a web application (Mac / Linux at the moment) that helps you view and organize your "stash" from any device on your network via your favorite web browser. Stashserver will store information about your collection in a database which you can instantly search, filter, and sort your videos and pictures.
 
 **Current Features**
 * Instantly view and search for any video or image in your collection.
