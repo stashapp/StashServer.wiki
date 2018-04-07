@@ -11,4 +11,10 @@ StashServer is a web application (Mac / Linux at the moment) that helps you view
 * Create markers within a video to note interesting events in the scene.(new!)
 * Scan for new files in your collection and generate previews all within StashServer. (new!)
 
-Stash is still very early in its development. You should expect things to be a bit rough around the edges and occasionally break. That said, StashServer is very usable if you're a bit handy on the command line. If you have suggestions for any features please submit them in the [Issues](https://github.com/StashApp/StashServer/issues) area. 
+Stash is still very early in its development. You should expect things to be a bit rough around the edges and occasionally break. That said, StashServer is very usable if you're a bit handy on the command line. If you have suggestions for any features please submit them in the [Issues](https://github.com/StashApp/StashServer/issues) area.
+
+## Installation
+Docker Install
+Source Install
+* Linux
+* MacOS
