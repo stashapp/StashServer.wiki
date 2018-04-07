@@ -15,6 +15,7 @@ StashServer is a web application (Mac / Linux at the moment) that helps you view
 
 ## Installation
 Docker Install
+* [Docker](Install-from-Docker) (Mac / Linux)
 
 Source Install
 * [Linux (Ubuntu)](Install-from-Source-(Ubuntu)) :penguin:
