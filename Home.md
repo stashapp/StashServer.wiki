@@ -14,8 +14,7 @@ StashServer is a web application (Mac / Linux at the moment) that helps you view
 :warning: Stash is still very early in its development. You should expect things to be a bit rough around the edges and occasionally break. That said, StashServer is very usable if you're a bit handy with the command line. If you have suggestions for any features please submit them in the [Issues](/StashApp/StashServer/issues) area.
 
 ## Installation
-Docker Install
-* [Docker](Install-from-Docker) (tested: Mac / Linux)
+[Docker Install](Install-from-Docker) - Simplest (tested on Mac / Linux)
 
 Source Install
 * [Linux (Ubuntu)](Install-from-Source-(Ubuntu))
