@@ -49,7 +49,7 @@ stash_downloads_directory: '/home/stash/Stash/downloads'
 28. Build the frontend with `ng build --prod`
 29. Start nginx again with: `systemctl start nginx`
 30. Change back to the server directory: `cd ../stashserver`
-31. Run the back end stashserver with `puma -t 8:32`
+31. Run the back end stashserver with `rails s` or `puma -t 8:32`
 
 You should now be able to access the app from http://your_ip_here:8008 as long as the server is running in the terminal.
 
