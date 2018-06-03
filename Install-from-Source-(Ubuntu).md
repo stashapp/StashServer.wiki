@@ -3,7 +3,7 @@
 1. Open your favorite terminal app
 2. Change to your home folder by running `cd ~`
 3. Update packages by running `sudo apt-get update`
-4. Install required dependencies by running `sudo apt-get install -y ffmpeg imagemagick libmagic-dev aria2 nodejs npm ruby ruby-dev ruby-bundler sqlite3 libsqlite3-dev nginx git dialog zlib1g-dev patch liblzma-dev npm`
+4. Install required dependencies by running `sudo apt-get install -y ffmpeg imagemagick libmagic-dev aria2 nodejs npm ruby ruby-dev ruby-bundler sqlite3 libsqlite3-dev nginx git dialog zlib1g-dev patch liblzma-dev`
 5. Install optional dependencies if you want to enable the metadata scraper: `sudo apt-get install -y chromium-chromedriver aria2 curl`
 6. Make a folder for the stash app and change to that folder by running `mkdir Stash && cd Stash`
 7. Run the following command to download the server `git clone https://github.com/stashapp/stashserver.git`
