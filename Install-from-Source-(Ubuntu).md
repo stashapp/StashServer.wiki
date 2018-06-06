@@ -51,7 +51,7 @@ stash_downloads_directory: '/home/stash/Stash/downloads'
 30. Start nginx again with: `systemctl start nginx`
 31. Change back to the server directory: `cd ../stashserver`
 32. Run the back end stashserver with `rails s` or `puma -t 8:32`
-33. Open a new terminal and run the `update_schema.sh` in the stashfrontend directory. You might have to run this periodically after updating your git repo (`git pull`).
+33. Open a new terminal and run the `update_schema.sh` in the stashfrontend directory. You might have to run this periodically after updating your git repos (`git pull`).
 
 You should now be able to access the app from http://your_ip_here:8008 as long as the server is running in the terminal.
 
