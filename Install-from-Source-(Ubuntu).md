@@ -32,7 +32,7 @@ stash_cache_directory: '/home/stash/Stash/cache'
 # The location to store scraped downloads
 stash_downloads_directory: '/home/stash/Stash/downloads'
 ```
-1. Set up the database with `rails db:migrate`.  Test that the server runs correctly by typing `rails s`.  If there are no errors then you have set it up correctly.  Push `Ctrl+C` to quit the server.
+20. Set up the database with `rails db:migrate`.  Test that the server runs correctly by typing `rails s`.  If there are no errors then you have set it up correctly.  Push `Ctrl+C` to quit the server.
 1. Run this command to change over to the frontend folder: `cd ../stashfrontend`
 1. Install Gulp CLI globally: `sudo npm install gulp-cli -g`
 1. Install Angular CLI globally: `sudo npm install @angular/cli -g`
