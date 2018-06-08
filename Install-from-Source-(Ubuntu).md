@@ -12,16 +12,10 @@
 1. Remove the default nginx site by running `sudo rm /etc/nginx/sites-enabled/default`
 1. Copy the server nginx config by running `sudo cp stashserver/docker/nginx_proxy.conf /etc/nginx/sites-available/stash.conf`
 1. Enable the stashserver site in nginx `sudo ln -s /etc/nginx/sites-available/stash.conf /etc/nginx/sites-enabled/stash.conf`
-1. Modify the server nginx config by running the following command:
-```
-sudo sed -i 's#/home/app/stash/public#'`pwd`'/stashserver/public#' /etc/nginx/sites-enabled/stash.conf
-```
+1. Modify the server nginx config by running `sudo sed -i 's#/home/app/stash/public#'`pwd`'/stashserver/public#' /etc/nginx/sites-enabled/stash.conf`
 1. Copy the frontend nginx config by running `sudo cp stashserver/docker/nginx_frontend.conf /etc/nginx/sites-enabled/stash_frontend.conf`
 1. Enable the frontend site in nginx `sudo ln -s /etc/nginx/sites-available/stash_frontend.conf /etc/nginx/sites-enabled/stash_frontend.conf`
-1. Modify the frontend nginx config by running:
-```
-sudo sed -i 's#/home/app/frontend#'`pwd`'/stashfrontend/dist#' /etc/nginx/sites-enabled/stash_frontend.conf
-```
+1. Modify the frontend nginx config by running:`sudo sed -i 's#/home/app/frontend#'`pwd`'/stashfrontend/dist#' /etc/nginx/sites-enabled/stash_frontend.conf`
 1. Change to the server directory: `cd stashserver`
 1. Install the gems with: `bundle install`
 1. Make a file called `application.yml` located in the `stashserver/config` folder and edit the paths as necessary.  Here is an example (change the paths where it makes sense for you)
