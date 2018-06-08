@@ -1,30 +1,30 @@
 # Ubuntu (17.10 and 18.04)
 
 1. Open your favorite terminal app
-2. Change to your home folder by running `cd ~`
-3. Update packages by running `sudo apt-get update`
-4. Install required dependencies by running `sudo apt-get install -y ffmpeg imagemagick libmagic-dev aria2 nodejs npm ruby ruby-dev ruby-bundler sqlite3 libsqlite3-dev nginx git dialog zlib1g-dev patch liblzma-dev`
-5. Install optional dependencies if you want to enable the metadata scraper: `sudo apt-get install -y chromium-chromedriver aria2 curl`
-6. Make a folder for the stash app and change to that folder by running `mkdir Stash && cd Stash`
-7. Run the following command to download the server `git clone https://github.com/stashapp/stashserver.git`
-8. Run the following command to download the frontend `git clone https://github.com/stashapp/stashfrontend.git`
-9. Stop nginx by running `systemctl stop nginx`
-10. Remove the default nginx site by running `sudo rm /etc/nginx/sites-enabled/default`
-11. Copy the server nginx config by running `sudo cp stashserver/docker/nginx_proxy.conf /etc/nginx/sites-available/stash.conf`
-12. Enable the stashserver site in nginx `sudo ln -s /etc/nginx/sites-available/stash.conf /etc/nginx/sites-enabled/stash.conf`
-13. Modify the server nginx config by running the following command:
+1. Change to your home folder by running `cd ~`
+1. Update packages by running `sudo apt-get update`
+1. Install required dependencies by running `sudo apt-get install -y ffmpeg imagemagick libmagic-dev aria2 nodejs npm ruby ruby-dev ruby-bundler sqlite3 libsqlite3-dev nginx git dialog zlib1g-dev patch liblzma-dev`
+1. Install optional dependencies if you want to enable the metadata scraper: `sudo apt-get install -y chromium-chromedriver aria2 curl`
+1. Make a folder for the stash app and change to that folder by running `mkdir Stash && cd Stash`
+1. Run the following command to download the server `git clone https://github.com/stashapp/stashserver.git`
+1. Run the following command to download the frontend `git clone https://github.com/stashapp/stashfrontend.git`
+1. Stop nginx by running `systemctl stop nginx`
+1. Remove the default nginx site by running `sudo rm /etc/nginx/sites-enabled/default`
+1. Copy the server nginx config by running `sudo cp stashserver/docker/nginx_proxy.conf /etc/nginx/sites-available/stash.conf`
+1. Enable the stashserver site in nginx `sudo ln -s /etc/nginx/sites-available/stash.conf /etc/nginx/sites-enabled/stash.conf`
+1. Modify the server nginx config by running the following command:
 ```
 sudo sed -i 's#/home/app/stash/public#'`pwd`'/stashserver/public#' /etc/nginx/sites-enabled/stash.conf
 ```
-14. Copy the frontend nginx config by running `sudo cp stashserver/docker/nginx_frontend.conf /etc/nginx/sites-enabled/stash_frontend.conf`
-15. Enable the frontend site in nginx `sudo ln -s /etc/nginx/sites-available/stash_frontend.conf /etc/nginx/sites-enabled/stash_frontend.conf`
-16. Modify the frontend nginx config by running:
+1. Copy the frontend nginx config by running `sudo cp stashserver/docker/nginx_frontend.conf /etc/nginx/sites-enabled/stash_frontend.conf`
+1. Enable the frontend site in nginx `sudo ln -s /etc/nginx/sites-available/stash_frontend.conf /etc/nginx/sites-enabled/stash_frontend.conf`
+1. Modify the frontend nginx config by running:
 ```
 sudo sed -i 's#/home/app/frontend#'`pwd`'/stashfrontend/dist#' /etc/nginx/sites-enabled/stash_frontend.conf
 ```
-17. Change to the server directory: `cd stashserver`
-18. Install the gems with: `bundle install`
-19. Make a file called `application.yml` located in the `stashserver/config` folder and edit the paths as necessary.  Here is an example (change the paths where it makes sense for you)
+1. Change to the server directory: `cd stashserver`
+1. Install the gems with: `bundle install`
+1. Make a file called `application.yml` located in the `stashserver/config` folder and edit the paths as necessary.  Here is an example (change the paths where it makes sense for you)
 ```
 # The location of the stash
 stash_directory: '/home/stash/Stash/content'
