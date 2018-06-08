@@ -38,20 +38,16 @@ stash_cache_directory: '/home/stash/Stash/cache'
 # The location to store scraped downloads
 stash_downloads_directory: '/home/stash/Stash/downloads'
 ```
-20. Set up the database with `rails db:migrate`.  Test that the server runs correctly by typing `rails s`.  If there are no errors then you have set it up correctly.  Push `Ctrl+C` to quit the server.
-21. Run this command to change over to the frontend folder: `cd ../stashfrontend`
-22. Install Gulp CLI globally: `sudo npm install gulp-cli -g`
-23. Install Angular CLI globally: `sudo npm install @angular/cli -g`
-24. Install the frontend dependencies: `npm install`
-25. Change into the CSS directory: `cd semantic`
-26. Install gulp: `npm install gulp`
-27. Build the CSS: `gulp build`
-28. Change back to the frontend folder: `cd ..`
-29. Build the frontend with `ng build --prod`
-30. Start nginx again with: `systemctl start nginx`
-31. Change back to the server directory: `cd ../stashserver`
-32. Run the back end stashserver with `rails s` or `puma -t 8:32`
-33. Open a new terminal and run the `update_schema.sh` in the stashfrontend directory. You might have to run this periodically after updating your git repos (`git pull`).
+1. Set up the database with `rails db:migrate`.  Test that the server runs correctly by typing `rails s`.  If there are no errors then you have set it up correctly.  Push `Ctrl+C` to quit the server.
+1. Run this command to change over to the frontend folder: `cd ../stashfrontend`
+1. Install Gulp CLI globally: `sudo npm install gulp-cli -g`
+1. Install Angular CLI globally: `sudo npm install @angular/cli -g`
+1. Install the frontend dependencies: `npm install`
+1. Build the frontend with `ng build --prod`
+1. Start nginx again with: `systemctl start nginx`
+1. Change back to the server directory: `cd ../stashserver`
+1. Run the back end stashserver with `rails s` or `puma -t 8:32`
+1. Open a new terminal and run the `update_schema.sh` in the stashfrontend directory. You might have to run this periodically after updating your git repos (`git pull`).
 
 You should now be able to access the app from http://your_ip_here:8008 as long as the server is running in the terminal.
 
