@@ -20,10 +20,10 @@
 1. Install the gems with: `bundle install`
 1. Make a file called `application.yml` located in the `stashserver/config` folder and edit the paths as necessary.  Here is an example (change the paths where it makes sense for you)
 ```
-# The location of the stash
+# The location of your videos and zipped pics (galleries).
 stash_directory: '/home/stash/Stash/content'
 
-# The location metadata should be exported to
+# The location metadata should be exported to, previews, etc.
 stash_metadata_directory: '/home/stash/Stash/metadata'
 
 # The location to store cache files
