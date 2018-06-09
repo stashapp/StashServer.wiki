@@ -21,8 +21,14 @@ Source Install - Early Adopters. Get the latest features and fixes.
 * [MacOS](Install-from-Source-(MacOS))
 
 ## Troubleshooting
-After upgrading your OS, you get and error something like:
+After upgrading your OS, and trying to run `rails s` you get an error that states something like:
+
 `/usr/bin/ruby1.9.1: No such file or directory - /usr/share/rubygems-integration/1.9.1/gems/bundler-1.3.5/bin/bundle (LoadError)`
+
 To fix this, reinstall the bundler as root `sudo gem install bundle`
-After an OS upgrade you might also see something like '/some/ruby/gem/rubyscript.rm:21 in 'require': cannot load such file -- 'nokogiri/....'
+
+After an OS upgrade you might also see an error which looks something like
+
+`/some/ruby/gem/rubyscript.rm:21 in 'require': cannot load such file -- 'nokogiri/....`
+
 You'll need to reinstall the gem it's complaining about `gem install nokogiri` in this place. You may need to run the command as root depending on what gem you're installing.
