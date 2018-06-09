@@ -1,4 +1,4 @@
-StashServer is a web application (Mac / Linux at the moment) that helps you view and organize your "stash" from any device on your network via your favorite web browser. Stashserver will store information about your collection in a database which you can instantly search, filter, and sort your videos and pictures.
+StashServer is a web application (Mac / Linux at the moment) that helps you view and organize your "stash" from any device on your network via your favorite web browser. Stashserver will store information about your collection in a database which will allow you to instantly search, filter, and sort your videos and pictures.
 
 **Current Features**
 * Instantly view and search for any video or image in your collection.
@@ -8,7 +8,7 @@ StashServer is a web application (Mac / Linux at the moment) that helps you view
 * Scrubbing across a video presents a video preview of your current location in the video (VTT)
 * Awesome SceneWall that creates a video wall with previews of your movies constantly playing.
 * Data portability. Export the information in StashServer to JSON format which can be imported into other applications.
-* Create markers within a video to note interesting events in the scene.  :new:
+* Use markers and tags in a video to note interesting events in a scene.  :new:
 * Scan for new files in your collection and generate previews all within StashServer. :new:
 
 :warning: Stash is still very early in its development. You should expect things to be a bit rough around the edges and occasionally break. That said, StashServer is very usable if you're a bit handy with the command line. If you have suggestions for any features please submit them in the [Issues](/StashApp/StashServer/issues) area.
@@ -19,3 +19,10 @@ StashServer is a web application (Mac / Linux at the moment) that helps you view
 Source Install - Early Adopters. Get the latest features and fixes.
 * [Linux (Ubuntu)](Install-from-Source-(Ubuntu))
 * [MacOS](Install-from-Source-(MacOS))
+
+## Troubleshooting
+After upgrading your OS, you get and error something like:
+`/usr/bin/ruby1.9.1: No such file or directory - /usr/share/rubygems-integration/1.9.1/gems/bundler-1.3.5/bin/bundle (LoadError)`
+To fix this, reinstall the bundler as root `sudo gem install bundle`
+After an OS upgrade you might also see something like '/some/ruby/gem/rubyscript.rm:21 in 'require': cannot load such file -- 'nokogiri/....'
+You'll need to reinstall the gem it's complaining about `gem install nokogiri` in this place. You may need to run the command as root depending on what gem you're installing.
