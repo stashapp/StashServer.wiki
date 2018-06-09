@@ -42,13 +42,10 @@ stash_downloads_directory: '/home/stash/Stash/downloads'
 21. Install Gulp CLI globally: `sudo npm install gulp-cli -g`
 22. Install Angular CLI globally: `sudo npm install @angular/cli -g`
 23. Install the frontend dependencies: `npm install`
-24. Change into the CSS directory and install gulp: `cd semantic && npm install gulp`
-25. Build the CSS: `gulp build`
-26. Change back to the frontend folder: `cd ..`
-27. Build the frontend with `ng build --prod`
-28. Start nginx again with: `systemctl start nginx`
-29. Change back to the server directory: `cd ../stashserver`
-30. Run the back end stashserver with `puma -t 8:32`
+24. Build the frontend with `ng build --prod`
+25. Start nginx again with: `systemctl start nginx`
+26. Change back to the server directory: `cd ../stashserver`
+27. Run the back end stashserver with `puma -t 8:32`
 
 You should now be able to access the app from http://your_ip_here:8008 as long as the server is running in the terminal.
 
