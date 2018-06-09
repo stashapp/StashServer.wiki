@@ -21,7 +21,7 @@ Source Install - Early Adopters. Get the latest features and fixes.
 * [MacOS](Install-from-Source-(MacOS))
 
 ## Troubleshooting
-After upgrading your OS, and trying to run `rails s` you get an error that states something like:
+After upgrading your OS, and you try to run `rails s` or `puma -t 8:32` you get an error that states something like:
 
 `/usr/bin/ruby1.9.1: No such file or directory - /usr/share/rubygems-integration/1.9.1/gems/bundler-1.3.5/bin/bundle (LoadError)`
 
