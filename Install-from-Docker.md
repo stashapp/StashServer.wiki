@@ -17,4 +17,4 @@ To run the rake tasks:
 1. Log into the docker container you created `docker exec -it stash /bin/bash`
 2. Enter the stashserver directory in your container `cd /home/stash/stashserver`
 3. Make sure the user in the docker container can write to the directories you specified in the .env file (except the STASH_DATA directory which only needs read access).
-4. You should be able to run the rake tasks as needed to scan/add media to your stash collection e.g. `bin\rails metadata:generate_all`. 
+4. You should be able to run the rake tasks as needed to scan/add media to your stash collection e.g. `bin/rails metadata:generate_all`. 
