@@ -45,7 +45,3 @@ stash_downloads_directory: '/home/stash/Stash/downloads'
 
 You should now be able to access the app from http://your_ip_here:8008 as long as the server is running in the terminal.
 
-## Troubleshooting
-
-### Puma listening on 0.0.0.0
-Run `rails s -b your_ip_here` or `rails s -b 127.0.0.1`
