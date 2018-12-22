@@ -32,3 +32,6 @@ After an OS upgrade you might also see an error which looks something like
 `/some/ruby/gem/rubyscript.rm:21 in 'require': cannot load such file -- 'nokogiri/....`
 
 You'll need to reinstall the gem it's complaining about `gem install nokogiri` in this place. You may need to run the command as root depending on what gem you're installing.
+
+** StashFrontend reports 0 Scenes, 0 Galleries, 0 Performers, etc. (Puma is listening on 0.0.0.0)
+This happens when Puma is listening on 0.0.0.0. To correct close the current instance of rails and run using `rails s -b your_ip_here` or `rails s -b 127.0.0.1`
