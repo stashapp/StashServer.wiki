@@ -27,7 +27,7 @@ StashFrontEnd is currently lacking many basics options, such as deleting a perfo
 
 `rails c`
 
-`Performer.find(id).destroy` where `id`
+`Performer.find(id).destroy`
 
 ## Troubleshooting
 After upgrading your OS, and you try to run `rails s` or `puma -t 8:32` you get an error that states something like:
