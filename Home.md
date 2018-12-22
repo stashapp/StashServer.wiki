@@ -20,6 +20,14 @@ Source Install - Early Adopters. Get the latest features and fixes.
 * [Linux (Ubuntu)](Install-from-Source-(Ubuntu))
 * [MacOS](Install-from-Source-(MacOS))
 
+## Misc
+**How to delete a performer**
+
+StashFrontEnd is currently lacking many basics options, such as deleting a performer. To delete a performer run the following commands in a terminal where `id` is the number in the StashFrontend URL http://stashfrontend ip:8080/performers/`id`
+
+`rails c`
+`Performer.find(id).destroy` where `id`
+
 ## Troubleshooting
 After upgrading your OS, and you try to run `rails s` or `puma -t 8:32` you get an error that states something like:
 
