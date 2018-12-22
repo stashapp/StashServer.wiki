@@ -26,6 +26,7 @@ Source Install - Early Adopters. Get the latest features and fixes.
 StashFrontEnd is currently lacking many basics options, such as deleting a performer. To delete a performer run the following commands in a terminal where `id` is the number in the StashFrontend URL http://stashfrontend ip:8080/performers/`id`
 
 `rails c`
+
 `Performer.find(id).destroy` where `id`
 
 ## Troubleshooting
