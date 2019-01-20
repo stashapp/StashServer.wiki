@@ -3,7 +3,9 @@
 1. Open your favorite terminal app
 1. Change to your home folder by running `cd ~`
 1. Update packages by running `sudo apt-get update`
-1. Install required dependencies by running `sudo apt-get install -y ffmpeg imagemagick libmagic-dev aria2 nodejs npm ruby ruby-dev ruby-bundler sqlite3 libsqlite3-dev nginx git dialog zlib1g-dev patch liblzma-dev`
+1. Install an LTS release of Nodejs using the install instructions at https://nodejs.org/en/
+1. Install yarn using Yarn's install instructions at https://yarnpkg.com/lang/en/docs/install/#debian-stable
+1. Install required dependencies by running `sudo apt-get install -y ffmpeg imagemagick libmagic-dev aria2 ruby ruby-dev ruby-bundler sqlite3 libsqlite3-dev nginx git dialog zlib1g-dev patch liblzma-dev`
 1. Install optional dependencies if you want to enable the metadata scraper: `sudo apt-get install -y chromium-chromedriver aria2 curl`
 1. Make a folder for the stash app and change to that folder by running `mkdir Stash && cd Stash`
 1. Run the following command to download the server `git clone https://github.com/stashapp/stashserver.git`
