@@ -1,7 +1,7 @@
 # Ubuntu (18.04)
 
 1. Open your favorite terminal app
-1. Change to your home folder by running `cd ~`
+1. Run the `cd` command to where you want to install stash. Stash has two parts, each of which needs it's own directory (stashserver and stashfrontend)
 1. Update packages by running `sudo apt-get update`
 1. Install an LTS release of Nodejs using the install instructions at https://nodejs.org/en/
 1. Install yarn using Yarn's install instructions at https://yarnpkg.com/lang/en/docs/install/#debian-stable
