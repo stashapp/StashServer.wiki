@@ -19,6 +19,7 @@
 1. Enable the frontend site in nginx `sudo ln -s /etc/nginx/sites-available/stash_frontend.conf /etc/nginx/sites-enabled/stash_frontend.conf`
 1. Modify the frontend nginx config by running:`sudo sed -i 's#/home/app/frontend#'`pwd`'/stashfrontend/dist#' /etc/nginx/sites-enabled/stash_frontend.conf`
 1. Change to the server directory: `cd stashserver`
+1. Make sure your gem installer works ok `gem install bundler`
 1. Install the gems with: `bundle install`
 1. Make a file called `application.yml` located in the `stashserver/config` folder and edit the paths as necessary.  Here is an example (change the paths where it makes sense for you)
 ```
@@ -36,13 +37,13 @@ stash_downloads_directory: '/home/stash/Stash/downloads'
 ```
 20. Set up the database with `rails db:migrate`.  Test that the server runs correctly by typing `rails s`.  If there are no errors then you have set it up correctly.  Push `Ctrl+C` to quit the server.
 1. Run this command to change over to the frontend folder: `cd ../stashfrontend`
-1. Install Gulp CLI globally: `sudo npm install gulp-cli -g`
-1. Install Angular CLI globally: `sudo npm install @angular/cli -g`
+1. Install Gulp CLI globally: `sudo yarn global add gulp`
+1. Install Angular CLI globally: `sudo yarn global add @angular/cli`
 1. Install the frontend dependencies: `npm install`
 1. Build the frontend with `ng build --prod`
 1. Start nginx again with: `systemctl start nginx`
 1. Change back to the server directory: `cd ../stashserver`
-1. Run the back end stashserver with `rails s` or `puma -t 8:32`
+1. Run the back end stashserver with `rails s`
 1. Open a new terminal and run the `update_schema.sh` in the stashfrontend directory. You might have to run this periodically after updating your git repos (`git pull`).
 
 You should now be able to access the app from http://your_ip_here:8008 as long as the server is running in the terminal.
