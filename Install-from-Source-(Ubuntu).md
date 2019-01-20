@@ -1,4 +1,4 @@
-# Ubuntu (17.10 and 18.04)
+# Ubuntu (18.04)
 
 1. Open your favorite terminal app
 1. Change to your home folder by running `cd ~`
