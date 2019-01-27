@@ -29,7 +29,7 @@ StashFrontEnd is currently lacking many basics options, such as deleting a perfo
 
 `Performer.find(id).destroy`
 
-**How to run Stash from a virtual machine**
+**How to access a Stash virtual machine guest from host**
 
 ***VirtualBox***
 
