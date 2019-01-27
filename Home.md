@@ -29,16 +29,17 @@ StashFrontEnd is currently lacking many basics options, such as deleting a perfo
 
 `Performer.find(id).destroy`
 
-**How to run Stash from a VM behind NAT**
+**How to run Stash from a virtual machine**
 
 ***VirtualBox***
 
-File menu > Settings > Network > NAT > Set up portfowarding rules for the following ports:
-Host port 4000, guest port 4000
-Host port 3000, guest port 3000
-Host port 8008, guest port 8008
+File menu > Settings > Network > NAT > Set up port forwarding rules for the following ports:
 
-Be sure Puma is started on the default port 3000. Access Stash in browser by going to http://127.0.0.1:8008
+* Rule: Host port 4000, guest port 4000
+* Rule for puma: Host port 3000, guest port 3000
+* Rule for http: Host port 8008, guest port 8008
+
+Be sure Puma is started on the default port 3000. Access Stash in browser from host machine by going to http://127.0.0.1:8008
 
 ## Troubleshooting
 After upgrading your OS, and you try to run `rails s` or `puma -t 8:32` you get an error that states something like:
