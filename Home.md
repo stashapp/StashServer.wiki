@@ -30,7 +30,9 @@ StashFrontEnd is currently lacking many basics options, such as deleting a perfo
 `Performer.find(id).destroy`
 
 **How to run Stash from a VM behind NAT**
+
 ***VirtualBox***
+
 File menu > Settings > Network > NAT > Set up portfowarding rules for the following ports:
 Host port 4000, guest port 4000
 Host port 3000, guest port 3000
