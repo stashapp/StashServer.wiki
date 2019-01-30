@@ -35,9 +35,10 @@ StashFrontEnd is currently lacking many basics options, such as deleting a perfo
 
 File menu > Settings > Network > NAT > Set up port forwarding rules for the following ports:
 
-* Rule: Host port 4000, guest port 4000
-* Rule for puma: Host port 3000, guest port 3000
-* Rule for http: Host port 8008, guest port 8008
+* Rule: Host port 3000, guest port 3000, "puma"
+* Rule: Host port 4000, guest port 4000, "ngnix reverse proxy"
+* Rule: Host port 4001, guest port 4001, "https"
+* Rule: Host port 8008, guest port 8008, "ngnix"
 
 Be sure Puma is started on the default port 3000. Access Stash in browser from host machine by going to http://127.0.0.1:8008
 
